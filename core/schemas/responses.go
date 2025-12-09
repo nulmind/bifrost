@@ -55,6 +55,7 @@ type BifrostResponsesResponse struct {
 	MaxOutputTokens    *int                                `json:"max_output_tokens,omitempty"`
 	MaxToolCalls       *int                                `json:"max_tool_calls,omitempty"`
 	Metadata           *map[string]any                     `json:"metadata,omitempty"`
+	Model              string                              `json:"model"`
 	Output             []ResponsesMessage                  `json:"output,omitempty"`
 	ParallelToolCalls  *bool                               `json:"parallel_tool_calls,omitempty"`
 	PreviousResponseID *string                             `json:"previous_response_id,omitempty"`
@@ -63,6 +64,7 @@ type BifrostResponsesResponse struct {
 	Reasoning          *ResponsesParametersReasoning       `json:"reasoning,omitempty"`         // Configuration options for reasoning models
 	SafetyIdentifier   *string                             `json:"safety_identifier,omitempty"` // Safety identifier
 	ServiceTier        *string                             `json:"service_tier,omitempty"`
+	Status             *string                             `json:"status,omitempty"` // completed, failed, in_progress, cancelled, queued, or incomplete
 	StreamOptions      *ResponsesStreamOptions             `json:"stream_options,omitempty"`
 	Store              *bool                               `json:"store,omitempty"`
 	Temperature        *float64                            `json:"temperature,omitempty"`

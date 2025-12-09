@@ -273,6 +273,11 @@
         "tab": "Changelogs",
         "icon": "bolt",
         "pages": [
+          "changelogs/v1.3.43",
+          "changelogs/v1.3.42",
+          "changelogs/v1.3.41",
+          "changelogs/v1.3.40",
+          "changelogs/v1.3.39",
           "changelogs/v1.3.38",
           {
             "group": "November 2025",
